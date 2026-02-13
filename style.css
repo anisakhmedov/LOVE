@@ -290,6 +290,11 @@ button {
 .yes{
     background-color: #00e01e;
     color: #fff;
+    text-transform: none;
+}
+a{
+    color: #fff;
+    text-decoration: none;
 }
 
 @-webkit-keyframes blink/*Safari and Chrome*/ {
